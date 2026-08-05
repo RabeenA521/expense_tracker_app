@@ -1,0 +1,26 @@
+name: expense_tracker_app
+description: "Auspify Internship - Task 4: Expense Tracker App"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  sqflite: ^2.3.3+1          # Step 3: Store expense records locally (real DB)
+  path: ^1.9.0                # Locate the sqlite db file on device
+  shared_preferences: ^2.2.3  # Store the monthly budget setting
+  uuid: ^4.4.0                 # Unique IDs for each expense
+  intl: ^0.19.0                # Currency & date formatting
+  fl_chart: ^0.68.0            # Category breakdown pie chart (data visualization)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
