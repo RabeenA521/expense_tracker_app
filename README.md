@@ -59,6 +59,6 @@ lib/
 
 ## Notes for submission
 - Source code: this whole folder
-- Push to GitHub, add screenshots to `screenshots/`, then update the table
-  above with your actual filenames (same process as Task 2)
-- Include the GitHub repo link in your submission form
+- Pushed to GitHub, added screenshots to `screenshots/`, then updated the table
+  above with my actual filenames (same process as Task 2)
+- repo https://github.com/RabeenA521/expense_tracker_app
